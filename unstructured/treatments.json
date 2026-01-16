@@ -1,0 +1,32 @@
+[
+  {
+    "t_id": "T01",
+    "name": "Paracetamol",
+    "cost": 50
+  },
+  {
+    "t_id": "T02",
+    "name": "Metformin",
+    "cost": 80
+  },
+  {
+    "t_id": "T03",
+    "name": "Amoxicillin",
+    "cost": 120
+  },
+  {
+    "t_id": "T04",
+    "name": "Ibuprofen",
+    "cost": 60
+  },
+  {
+    "t_id": "T05",
+    "name": "Amlodipine",
+    "cost": 90
+  },
+  {
+    "t_id": "T06",
+    "name": "Azithromycin",
+    "cost": 150
+  }
+]

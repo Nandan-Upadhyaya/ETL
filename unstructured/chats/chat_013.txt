@@ -1,0 +1,2 @@
+Patient: I am experiencing chest pain after taking the medicine.
+Doctor: Please continue Metformin and drink plenty of fluids. Visit if symptoms persist.

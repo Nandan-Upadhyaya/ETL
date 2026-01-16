@@ -1,0 +1,2 @@
+Patient: I am experiencing headache after taking the medicine.
+Doctor: Please continue Cetrizine and drink plenty of fluids. Visit if symptoms persist.

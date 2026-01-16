@@ -1,0 +1,3 @@
+2026-01-01 16:10:00 - Patient Anjali registered at reception
+2026-01-01 16:39:00 - Appointment booked with Doctor D241
+2026-01-01 17:39:00 - Treatment record created

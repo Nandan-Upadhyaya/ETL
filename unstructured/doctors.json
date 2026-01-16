@@ -1,0 +1,27 @@
+[
+  {
+    "do_id": "D201",
+    "name": "Dr. Mehta",
+    "de_id": "DEP01"
+  },
+  {
+    "do_id": "D202",
+    "name": "Dr. Roy",
+    "de_id": "DEP02"
+  },
+  {
+    "do_id": "D203",
+    "name": "Dr. Singh",
+    "de_id": "DEP03"
+  },
+  {
+    "do_id": "D204",
+    "name": "Dr. Patel",
+    "de_id": "DEP01"
+  },
+  {
+    "do_id": "D205",
+    "name": "Dr. Sharma",
+    "de_id": "DEP02"
+  }
+]

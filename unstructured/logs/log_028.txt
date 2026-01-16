@@ -1,0 +1,3 @@
+2026-01-01 12:02:00 - Patient Priya registered at reception
+2026-01-01 12:10:00 - Appointment booked with Doctor D286
+2026-01-01 13:07:00 - Treatment record created

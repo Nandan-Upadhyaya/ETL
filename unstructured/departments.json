@@ -1,0 +1,14 @@
+[
+  {
+    "de_id": "DEP01",
+    "name": "Medicine"
+  },
+  {
+    "de_id": "DEP02",
+    "name": "Orthopedics"
+  },
+  {
+    "de_id": "DEP03",
+    "name": "Cardiology"
+  }
+]

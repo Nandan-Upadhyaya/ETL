@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Treatments><record><t_id>T01</t_id><name>Paracetamol</name><cost>50</cost></record><record><t_id>T02</t_id><name>Metformin</name><cost>80</cost></record><record><t_id>T03</t_id><name>Amoxicillin</name><cost>120</cost></record><record><t_id>T04</t_id><name>Ibuprofen</name><cost>60</cost></record><record><t_id>T05</t_id><name>Amlodipine</name><cost>90</cost></record><record><t_id>T06</t_id><name>Azithromycin</name><cost>150</cost></record></Treatments>

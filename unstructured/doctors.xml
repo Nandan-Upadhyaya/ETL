@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Doctors><record><do_id>D201</do_id><name>Dr. Mehta</name><de_id>DEP01</de_id></record><record><do_id>D202</do_id><name>Dr. Roy</name><de_id>DEP02</de_id></record><record><do_id>D203</do_id><name>Dr. Singh</name><de_id>DEP03</de_id></record><record><do_id>D204</do_id><name>Dr. Patel</name><de_id>DEP01</de_id></record><record><do_id>D205</do_id><name>Dr. Sharma</name><de_id>DEP02</de_id></record></Doctors>

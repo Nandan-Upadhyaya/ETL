@@ -1,0 +1,3 @@
+2026-01-01 17:22:00 - Patient Rahul registered at reception
+2026-01-01 17:46:00 - Appointment booked with Doctor D250
+2026-01-01 18:36:00 - Treatment record created

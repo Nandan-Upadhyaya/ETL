@@ -1,0 +1,3 @@
+2026-01-01 13:49:00 - Patient Vikram registered at reception
+2026-01-01 14:19:00 - Appointment booked with Doctor D261
+2026-01-01 15:00:00 - Treatment record created

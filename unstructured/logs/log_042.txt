@@ -1,0 +1,3 @@
+2026-01-01 13:48:00 - Patient Karan registered at reception
+2026-01-01 13:59:00 - Appointment booked with Doctor D205
+2026-01-01 14:54:00 - Treatment record created

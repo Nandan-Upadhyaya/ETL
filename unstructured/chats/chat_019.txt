@@ -1,0 +1,2 @@
+Patient: I am experiencing dizziness after taking the medicine.
+Doctor: Please continue Ibuprofen and drink plenty of fluids. Visit if symptoms persist.

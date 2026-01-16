@@ -1,0 +1,4 @@
+2026-01-16 09:12:45 - Patient P102 registered at reception
+2026-01-16 09:30:10 - Appointment booked with Doctor D201
+2026-01-16 10:05:22 - Treatment record created for Patient P102
+2026-01-16 11:15:40 - Billing completed for Patient P102
