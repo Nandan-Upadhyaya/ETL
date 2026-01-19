@@ -1,0 +1,318 @@
+t_id,name,cost
+T0001,general medicine,179
+T0002,general medicine,173
+T0003,general medicine,141
+T0004,general medicine,284
+T0005,general medicine,106
+T0006,general medicine,277
+T0007,general medicine,50
+T0008,general medicine,161
+T0009,general medicine,211
+T0010,paracetamol,142
+T0011,paracetamol,204
+T0012,paracetamol,131
+T0013,general medicine,84
+T0014,general medicine,51
+T0015,general medicine,133
+T0016,paracetamol,187
+T0017,metformin,283
+T0018,azithromycin,174
+T0019,general medicine,196
+T0020,general medicine,53
+T0021,general medicine,258
+T0022,metformin,187
+T0023,general medicine,147
+T0024,metformin,217
+T0025,ibuprofen,131
+T0026,ibuprofen,125
+T0027,general medicine,226
+T0028,metformin,288
+T0029,paracetamol,237
+T0030,amoxicillin,124
+T0031,ibuprofen,223
+T0032,azithromycin,207
+T0033,general medicine,155
+T0034,ibuprofen,125
+T0035,general medicine,293
+T0036,general medicine,85
+T0037,general medicine,216
+T0038,ibuprofen,159
+T0039,general medicine,185
+T0040,general medicine,261
+T0041,paracetamol,263
+T0042,general medicine,57
+T0043,amlodipine,155
+T0044,amlodipine,192
+T0045,general medicine,188
+T0046,paracetamol,63
+T0047,paracetamol,96
+T0048,general medicine,143
+T0049,general medicine,160
+T0050,general medicine,70
+T0051,metformin,183
+T0052,general medicine,54
+T0053,general medicine,174
+T0054,amlodipine,261
+T0055,ibuprofen,249
+T0056,amlodipine,203
+T0057,amoxicillin,151
+T0058,ibuprofen,151
+T0059,metformin,151
+T0060,azithromycin,52
+T0061,general medicine,249
+T0062,azithromycin,299
+T0063,metformin,51
+T0064,amlodipine,90
+T0065,metformin,295
+T0066,general medicine,231
+T0067,metformin,95
+T0068,general medicine,152
+T0069,amoxicillin,101
+T0070,amoxicillin,171
+T0071,metformin,198
+T0072,general medicine,250
+T0073,azithromycin,84
+T0074,general medicine,190
+T0075,paracetamol,249
+T0076,general medicine,187
+T0077,amoxicillin,297
+T0078,general medicine,71
+T0079,general medicine,257
+T0080,azithromycin,72
+T0081,azithromycin,155
+T0082,metformin,133
+T0083,general medicine,124
+T0084,azithromycin,152
+T0085,amlodipine,53
+T0086,general medicine,122
+T0087,general medicine,145
+T0088,azithromycin,288
+T0089,general medicine,273
+T0090,amoxicillin,128
+T0091,azithromycin,129
+T0092,paracetamol,190
+T0093,general medicine,96
+T0094,general medicine,293
+T0095,amlodipine,82
+T0096,amoxicillin,104
+T0097,ibuprofen,275
+T0098,general medicine,174
+T0099,paracetamol,223
+T0100,azithromycin,83
+T0101,azithromycin,145
+T0102,metformin,106
+T0103,ibuprofen,150
+T0104,azithromycin,188
+T0105,general medicine,207
+T0106,amoxicillin,259
+T0107,general medicine,282
+T0108,azithromycin,68
+T0109,general medicine,86
+T0110,general medicine,180
+T0111,amlodipine,99
+T0112,amlodipine,60
+T0113,general medicine,257
+T0114,amlodipine,275
+T0115,general medicine,191
+T0116,amlodipine,125
+T0117,general medicine,153
+T0118,amlodipine,284
+T0119,amlodipine,238
+T0120,amoxicillin,281
+T0121,metformin,300
+T0122,azithromycin,225
+T0123,general medicine,107
+T0124,general medicine,291
+T0125,metformin,295
+T0126,amoxicillin,200
+T0127,azithromycin,74
+T0128,azithromycin,239
+T0129,ibuprofen,162
+T0130,ibuprofen,259
+T0131,general medicine,253
+T0132,general medicine,262
+T0133,general medicine,61
+T0134,ibuprofen,283
+T0135,paracetamol,222
+T0136,general medicine,179
+T0137,amoxicillin,149
+T0138,amlodipine,234
+T0139,general medicine,254
+T0140,ibuprofen,243
+T0141,general medicine,168
+T0142,amoxicillin,116
+T0143,azithromycin,133
+T0144,general medicine,202
+T0145,general medicine,203
+T0146,amlodipine,108
+T0147,paracetamol,116
+T0148,general medicine,121
+T0149,paracetamol,258
+T0150,azithromycin,178
+T0151,general medicine,264
+T0152,general medicine,103
+T0153,general medicine,254
+T0154,general medicine,142
+T0155,paracetamol,52
+T0156,amoxicillin,188
+T0157,amlodipine,89
+T0158,general medicine,266
+T0159,paracetamol,106
+T0160,general medicine,86
+T0161,amlodipine,284
+T0162,metformin,52
+T0163,general medicine,214
+T0164,paracetamol,166
+T0165,general medicine,218
+T0166,general medicine,86
+T0167,general medicine,108
+T0168,general medicine,184
+T0169,general medicine,265
+T0170,general medicine,77
+T0171,general medicine,256
+T0172,general medicine,144
+T0173,general medicine,66
+T0174,general medicine,132
+T0175,general medicine,125
+T0176,general medicine,134
+T0177,general medicine,275
+T0178,general medicine,191
+T0179,general medicine,265
+T0180,general medicine,241
+T0181,general medicine,133
+T0182,general medicine,90
+T0183,general medicine,148
+T0184,general medicine,52
+T0185,general medicine,265
+T0186,general medicine,215
+T0187,general medicine,55
+T0188,general medicine,172
+T0189,general medicine,176
+T0190,general medicine,103
+T0191,general medicine,175
+T0192,general medicine,218
+T0193,general medicine,139
+T0194,general medicine,158
+T0195,general medicine,226
+T0196,general medicine,80
+T0197,general medicine,253
+T0198,general medicine,253
+T0199,general medicine,193
+T0200,general medicine,101
+T0201,general medicine,277
+T0202,general medicine,107
+T0203,general medicine,282
+T0204,general medicine,63
+T0205,general medicine,102
+T0206,general medicine,142
+T0207,general medicine,238
+T0208,general medicine,222
+T0209,general medicine,128
+T0210,general medicine,298
+T0211,general medicine,224
+T0212,general medicine,186
+T0213,general medicine,166
+T0214,general medicine,159
+T0215,general medicine,240
+T0216,general medicine,93
+T0217,general medicine,54
+T0218,general medicine,109
+T0219,general medicine,289
+T0220,general medicine,192
+T0221,general medicine,225
+T0222,general medicine,272
+T0223,general medicine,232
+T0224,general medicine,64
+T0225,general medicine,211
+T0226,general medicine,195
+T0227,general medicine,194
+T0228,general medicine,224
+T0229,general medicine,119
+T0230,general medicine,179
+T0231,general medicine,57
+T0232,general medicine,186
+T0233,general medicine,186
+T0234,general medicine,167
+T0235,general medicine,74
+T0236,general medicine,56
+T0237,general medicine,232
+T0238,general medicine,130
+T0239,general medicine,151
+T0240,general medicine,264
+T0241,general medicine,66
+T0242,general medicine,148
+T0243,general medicine,273
+T0244,general medicine,143
+T0245,general medicine,273
+T0246,general medicine,221
+T0247,general medicine,78
+T0248,general medicine,271
+T0249,general medicine,245
+T0250,general medicine,215
+T0251,general medicine,244
+T0252,general medicine,122
+T0253,general medicine,205
+T0254,general medicine,92
+T0255,general medicine,186
+T0256,general medicine,172
+T0257,general medicine,84
+T0258,general medicine,155
+T0259,general medicine,296
+T0260,general medicine,216
+T0261,general medicine,248
+T0262,general medicine,136
+T0263,general medicine,88
+T0264,general medicine,92
+T0265,general medicine,164
+T0266,general medicine,76
+T0267,general medicine,188
+T0268,amlodipine,171
+T0269,metformin,146
+T0270,general medicine,241
+T0271,amlodipine,121
+T0272,metformin,257
+T0273,paracetamol,95
+T0274,amlodipine,197
+T0275,amlodipine,292
+T0276,paracetamol,178
+T0277,metformin,214
+T0278,metformin,280
+T0279,paracetamol,210
+T0280,general medicine,205
+T0281,general medicine,198
+T0282,metformin,191
+T0283,amoxicillin,232
+T0284,general medicine,95
+T0285,azithromycin,96
+T0286,metformin,59
+T0287,ibuprofen,250
+T0288,paracetamol,218
+T0289,azithromycin,154
+T0290,ibuprofen,220
+T0291,amoxicillin,95
+T0292,ibuprofen,52
+T0293,metformin,299
+T0294,metformin,267
+T0295,metformin,256
+T0296,metformin,71
+T0297,paracetamol,128
+T0298,ibuprofen,206
+T0299,metformin,230
+T0300,general medicine,121
+T0301,paracetamol,81
+T0302,general medicine,164
+T0303,amlodipine,297
+T0304,paracetamol,274
+T0305,general medicine,142
+T0306,azithromycin,293
+T0307,paracetamol,217
+T0308,paracetamol,207
+T0309,paracetamol,167
+T0310,ibuprofen,284
+T0311,azithromycin,207
+T0312,amlodipine,273
+T0313,general medicine,201
+T0314,metformin,164
+T0315,general medicine,273
+T0316,metformin,150
+T0317,paracetamol,90
